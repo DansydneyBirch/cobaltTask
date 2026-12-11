@@ -1,0 +1,2 @@
+DEFAULT_FORMAT = "text"
+VERBOSE = False
